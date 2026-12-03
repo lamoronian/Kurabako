@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="140" y1="60" x2="880" y2="980">
+      <stop offset="0" stop-color="#245466"/>
+      <stop offset="1" stop-color="#0a1820"/>
+    </linearGradient>
+    <linearGradient id="gloss" gradientUnits="userSpaceOnUse" x1="0" y1="32" x2="0" y2="420">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="120" y1="40" x2="900" y2="990">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#9BEFFF" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="sig" gradientUnits="userSpaceOnUse" x1="512" y1="240" x2="512" y2="760">
+      <stop offset="0" stop-color="#8CF0FD"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect x="32" y="32" width="960" height="960" rx="224"/>
+    </clipPath>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#bg)"/>
+  <path clip-path="url(#tile)" d="M32 32 H992 V330 C780 420 280 420 32 330 Z" fill="url(#gloss)"/>
+  <rect x="34" y="34" width="956" height="956" rx="222" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <g stroke="#9FB6C2" stroke-opacity="0.26" stroke-width="28" stroke-linecap="round">
+    <path d="M250 300 H420"/>
+    <path d="M250 392 H360"/>
+    <path d="M604 300 H774"/>
+    <path d="M664 392 H774"/>
+  </g>
+  <g stroke="url(#sig)" stroke-width="92" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M512 250 V584"/>
+    <path d="M352 468 L512 632 L672 468"/>
+    <path d="M276 744 H748"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(-16 -18)">
+    <path d="M512 262 V520"/>
+    <path d="M300 732 H640"/>
+  </g>
+</svg>
