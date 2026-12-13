@@ -5,10 +5,11 @@
 Kurabako には、次の第三者のソフトウェアが含まれています。それぞれのライセンスの条件（著作権の表示と保証の否認を含む）は、そのまま維持されます。
 Kurabako 本体の利用条件は [TERMS.md](TERMS.md) にあり、その中の二次配布の禁止は、これらの第三者のソフトウェアそのものについて、各ライセンスで認められている権利には及びません。
 
-ffmpeg と yt-dlp は、Kurabako には含まれていません。利用者の操作で、それぞれの公開元から取得され、それぞれのライセンスに従います。
+ffmpeg・yt-dlp・gallery-dl は、Kurabako には含まれていません。利用者の操作で、それぞれの公開元から取得され、それぞれのライセンスに従います。
 
 - FFmpeg（取得元: gyan.dev のビルド）: LGPL / GPL。https://ffmpeg.org/legal.html
 - yt-dlp: Unlicense。https://github.com/yt-dlp/yt-dlp
+- gallery-dl: GPL-2.0。https://codeberg.org/mikf/gallery-dl
 
 同梱しているフォントは Noto Sans JP（可変フォント。画面で使う文字を含む部分だけ）で、SIL Open Font License 1.1 です。
 

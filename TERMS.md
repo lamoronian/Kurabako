@@ -4,7 +4,7 @@
 
 ## 利用規約
 
-最終更新: 2026年12月4日
+最終更新: 2026年12月13日
 
 この規約は、Kurabako（以下「本ソフトウェア」）を使うときの約束です。本ソフトウェアを使った時点で、この規約に同意したものとします。
 
@@ -28,11 +28,11 @@
 
 含まれている第三者のソフトウェアの一覧は、THIRD-PARTY-NOTICES.md にあります。
 
-ffmpeg と yt-dlp は、本ソフトウェアには含まれていません。利用者の操作で、それぞれの公開元から取得し、それぞれのライセンスに従います。
+ffmpeg・yt-dlp・gallery-dl は、本ソフトウェアには含まれていません。利用者の操作で、それぞれの公開元から取得し、それぞれのライセンスに従います。
 
 ### 4. 保存してよいもの
 
-利用者は、保存する権利のあるものだけを保存します。著作権で保護された動画や音声を、権利者の許可なく保存・利用することはできません。
+利用者は、保存する権利のあるものだけを保存します。著作権で保護された動画・音声・画像を、権利者の許可なく保存・利用することはできません。
 
 暗号化（DRM）で保護されたコンテンツは、保存できません。DRM を回避する目的で、本ソフトウェアを使ってはいけません。
 
@@ -63,7 +63,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Terms of Use
 
-Last updated: December 4, 2026
+Last updated: December 13, 2026
 
 These terms apply when you use Kurabako (the “Software”). By using the Software you agree to them.
 
@@ -87,11 +87,11 @@ The prohibition in section 2 does not reach the rights that those licenses grant
 
 The list of included third-party software is in THIRD-PARTY-NOTICES.md.
 
-ffmpeg and yt-dlp are not included in the Software. They are downloaded from their publishers when you ask for it, and are governed by their own licenses.
+ffmpeg, yt-dlp and gallery-dl are not included in the Software. They are downloaded from their publishers when you ask for it, and are governed by their own licenses.
 
 ### 4. What you may save
 
-Save only what you have the right to save. You must not save or use copyrighted video or audio without the rights holder’s permission.
+Save only what you have the right to save. You must not save or use copyrighted video, audio or images without the rights holder’s permission.
 
 Content protected by encryption (DRM) cannot be saved. You must not use the Software to get around DRM.
 
