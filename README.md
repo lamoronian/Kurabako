@@ -23,12 +23,14 @@
 PowerShell で次のコマンドを実行し、表示された値が、Releases の `SHA256SUMS.txt` の値と一致することを確認してください。大文字と小文字の違いは問題ありません。
 
 ```powershell
-Get-FileHash .\Kurabako_0.1.3_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Kurabako_0.1.4_x64-setup.exe -Algorithm SHA256
 ```
 
 ### 前の版からの更新
 
 インストーラーをそのまま実行してください。設定と履歴は残ります。更新後の最初の起動で、変わった点が「What is New !」として表示されます。
+
+0.1.4 からは、新しい版があると起動時に画面の中央で知らせます。「更新する」を押すと、インストーラーを取得して SHA-256 を照合し、起動して Kurabako を終了します。設定の「アップデートを確認」でも確認できます。
 
 ### ffmpeger（旧名）からの更新
 
@@ -70,7 +72,8 @@ ffmpeger 0.1.0-beta1〜beta6 を使っている場合は、Kurabako のインス
 ## データと通信
 
 - 設定・履歴・ダウンロードした部品は、`%LOCALAPPDATA%\Kurabako` に保存されます。アンインストール後も残るため、不要な場合は削除してください。
-- 作者へ情報を送信する機能はありません。通信先は、指定したリンク先と、部品の取得元（ffmpeg は gyan.dev または GitHub、yt-dlp は GitHub、gallery-dl は Codeberg）です。アプリ専用の部品に新しい版があるかの確認にも、これらの取得元に接続します（起動時。設定で起動時の確認をオフにした部品は、その部品を使うとき）。
+- 作者へ情報を送信する機能はありません。通信先は、指定したリンク先、部品の取得元（ffmpeg は gyan.dev または GitHub、yt-dlp は GitHub、gallery-dl は Codeberg）、Kurabako の新しい版の確認と取得に使う GitHub です。アプリ専用の部品に新しい版があるかの確認にも、これらの取得元に接続します（起動時。設定で起動時の確認をオフにした部品は、その部品を使うとき）。
+- Kurabako の新しい版の確認は、起動時と「アップデートを確認」を押したときに行います。起動時の確認をオフにする設定はありません。
 
 ## 不具合の報告
 
@@ -92,5 +95,6 @@ Kurabako is a Windows app that saves video, audio and images from a link you pas
 - **Redistribution of this software is prohibited.** Please share the link to this page instead of the file. See [Terms of Use](TERMS.md).
 - Download the installer from [Releases](../../releases). It is not code-signed, so Windows SmartScreen may warn you: choose "More info", then "Run anyway".
 - Verify the download against `SHA256SUMS.txt`.
+- From 0.1.4, Kurabako checks GitHub for a new version at startup (and from Settings), and can download and start the installer for you.
 - Content protected by encryption (DRM) cannot be saved. Save only what you have the right to save.
 - This project is not affiliated with FFmpeg. FFmpeg is a trademark of Fabrice Bellard.
