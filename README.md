@@ -23,7 +23,7 @@
 PowerShell で次のコマンドを実行し、表示された値が、Releases の `SHA256SUMS.txt` の値と一致することを確認してください。大文字と小文字の違いは問題ありません。
 
 ```powershell
-Get-FileHash .\Kurabako_0.1.4_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Kurabako_0.1.5_x64-setup.exe -Algorithm SHA256
 ```
 
 ### 前の版からの更新

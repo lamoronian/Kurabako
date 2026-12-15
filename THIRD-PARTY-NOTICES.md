@@ -28,12 +28,19 @@ ffmpeg・yt-dlp・gallery-dl は、Kurabako には含まれていません。利
 | 名前 | バージョン | ライセンス |
 |---|---|---|
 | @fontsource-variable/noto-sans-jp | 5.3.1 | OFL-1.1 |
+| @tanstack/react-query | 5.108.7 | MIT |
 | lucide-react | 1.84.0 | ISC |
+| motion | 15.0.3 | MIT |
 | next | 16.4.6 | MIT |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |
+| zustand | 5.1.0 | MIT |
 | scheduler | 0.28.0 | MIT |
 | tailwindcss | 4.3.5 | MIT |
+| @tanstack/query-core | 5.108.7 | MIT |
+| framer-motion | 15.0.3 | MIT |
+| motion-dom | 15.0.3 | MIT |
+| motion-utils | 15.0.0 | MIT |
 
 ## Rust の部品（263 件）
 
@@ -328,7 +335,7 @@ ffmpeg・yt-dlp・gallery-dl は、Kurabako には含まれていません。利
 | zlib-rs | 0.6.9 | Zlib |
 | zmij | 1.0.23 | MIT |
 
-## ライセンスの本文（175 件）
+## ライセンスの本文（179 件）
 
 ### 本文 1
 
@@ -432,6 +439,34 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ### 本文 2
 
+対象: @tanstack/react-query 5.108.7, @tanstack/query-core 5.108.7
+
+````text
+MIT License
+
+Copyright (c) 2021-present Tanner Linsley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+### 本文 3
+
 対象: lucide-react 1.84.0
 
 ````text
@@ -480,7 +515,35 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 3
+### 本文 4
+
+対象: motion 15.0.3, motion-dom 15.0.3, motion-utils 15.0.0
+
+````text
+The MIT License (MIT)
+
+Copyright (c) 2024 [Motion](https://motion.dev) B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+### 本文 5
 
 対象: next 16.4.6
 
@@ -508,7 +571,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 4
+### 本文 6
 
 対象: react 19.3.1, react-dom 19.3.1, scheduler 0.28.0
 
@@ -536,7 +599,35 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 5
+### 本文 7
+
+対象: zustand 5.1.0
+
+````text
+MIT License
+
+Copyright (c) 2019 Paul Henschel
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+### 本文 8
 
 対象: tailwindcss 4.3.5
 
@@ -564,7 +655,35 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 6
+### 本文 9
+
+対象: framer-motion 15.0.3
+
+````text
+The MIT License (MIT)
+
+Copyright (c) 2018 Framer B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+### 本文 10
 
 対象: adler2 2.0.1
 
@@ -583,7 +702,7 @@ AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
 OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### 本文 7
+### 本文 11
 
 対象: adler2 2.0.1, cargo-platform 0.3.3
 
@@ -791,7 +910,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 8
+### 本文 12
 
 対象: adler2 2.0.1, anyhow 1.0.105, atomic-waker 1.1.2, camino 1.2.6, cargo_metadata 0.23.1, cargo-platform 0.3.3, ctor 1.0.14, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, itoa 1.0.19, once_cell 1.21.4, pin-project-lite 0.2.18, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 2.1.3, semver 1.0.28, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.154, serde_path_to_error 0.1.20, serde_repr 0.1.21, serde-untagged 0.1.9, servo_arc 0.5.0, siphasher 1.0.4, syn 2.0.119, syn 3.0.10, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, winnow 1.0.5, zmij 1.0.23
 
@@ -821,7 +940,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 9
+### 本文 13
 
 対象: aho-corasick 1.1.5, byteorder 1.5.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
 
@@ -831,7 +950,7 @@ This project is dual-licensed under the Unlicense and MIT licenses.
 You may use this code under the terms of either license.
 ````
 
-### 本文 10
+### 本文 14
 
 対象: aho-corasick 1.1.5, byteorder 1.5.0, memchr 2.8.3, walkdir 2.5.1
 
@@ -859,7 +978,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 11
+### 本文 15
 
 対象: aho-corasick 1.1.5, byteorder 1.5.0, memchr 2.8.3, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11
 
@@ -890,7 +1009,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <http://unlicense.org/>
 ````
 
-### 本文 12
+### 本文 16
 
 対象: alloc-no-stdlib 3.0.0, brotli 9.1.3, brotli-decompressor 6.4.1
 
@@ -909,7 +1028,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### 本文 13
+### 本文 17
 
 対象: alloc-stdlib 0.3.0
 
@@ -927,7 +1046,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### 本文 14
+### 本文 18
 
 対象: anyhow 1.0.105, constant_time_eq 0.6.2, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fdeflate 0.3.7, itoa 1.0.19, libc 0.2.191, miniz_oxide 0.8.9, miniz_oxide 0.9.1, num-conv 0.2.2, pin-project-lite 0.2.18, proc-macro2 1.0.107, quote 1.0.47, raw-window-handle 0.6.2, rustc-hash 2.1.3, ryu 1.0.23, semver 1.0.28, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.154, serde_path_to_error 0.1.20, serde_repr 0.1.21, serde_urlencoded 0.7.1, serde-untagged 0.1.9, syn 2.0.119, syn 3.0.10, sync_wrapper 1.0.2, tauri 2.13.0, tauri-codegen 2.8.0, tauri-macros 2.8.0, tauri-plugin-single-instance 2.5.5, tauri-runtime 2.13.0, tauri-runtime-wry 2.13.0, tauri-utils 2.11.0, thiserror 2.0.21, thiserror-impl 2.0.21, time 0.3.55, time-core 0.1.9, time-macros 0.2.32, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27
 
@@ -1110,7 +1229,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 ````
 
-### 本文 15
+### 本文 19
 
 対象: atomic-waker 1.1.2, base64 0.23.1, bit-set 0.11.1, bit-vec 0.10.2, bitflags 2.13.2, block-buffer 0.10.4, block-buffer 0.12.1, camino 1.2.6, cfg-if 1.0.5, const-oid 0.10.3, cpufeatures 0.2.17, cpufeatures 0.3.1, crossbeam-channel 0.5.17, crossbeam-utils 0.8.23, crypto-common 0.1.7, crypto-common 0.2.2, digest 0.10.7, digest 0.11.3, displaydoc 0.2.7, equivalent 1.0.3, fastrand 2.5.0, flate2 1.1.11, fnv 1.0.7, form_urlencoded 1.2.3, glob 0.3.4, hashbrown 0.17.2, heck 0.5.0, html5ever 0.40.1, httparse 1.10.1, httpdate 1.0.3, hybrid-array 0.4.15, hyper-tls 0.6.0, idna 1.1.0, idna_adapter 1.2.2, indexmap 2.14.2, keyboard-types 0.8.3, lock_api 0.4.14, log 0.4.35, markup5ever 0.40.0, mime 0.3.18, muda 0.22.0, once_cell 1.21.4, parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, png 0.18.1, qrcode 0.14.1, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, scopeguard 1.2.0, serde_with 3.25.0, serde_with_macros 3.25.0, serialize-to-javascript 0.1.2, serialize-to-javascript-impl 0.1.2, servo_arc 0.5.0, sha2 0.10.9, sha2 0.11.3, siphasher 1.0.4, smallvec 1.16.6, socket2 0.6.5, stable_deref_trait 1.2.1, string_cache 0.11.0, tendril 0.5.1, tray-icon 0.27.0, unicode-segmentation 1.13.3, url 2.5.9, utf_types 1.0.0, utf8_iter 1.1.0, uuid 1.29.3, web_atoms 0.3.0, window-vibrancy 0.8.1, wry 0.58.2, zeroize 1.9.2, zeroize_derive 1.5.0
 
@@ -1318,7 +1437,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 16
+### 本文 20
 
 対象: atomic-waker 1.1.2
 
@@ -1370,7 +1489,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 17
+### 本文 21
 
 対象: axum 0.8.9
 
@@ -1402,7 +1521,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 18
+### 本文 22
 
 対象: axum-core 0.5.6
 
@@ -1436,7 +1555,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 19
+### 本文 23
 
 対象: base64 0.23.1
 
@@ -1464,7 +1583,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 20
+### 本文 24
 
 対象: bit-set 0.11.1, bit-vec 0.10.2
 
@@ -1496,7 +1615,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 21
+### 本文 25
 
 対象: bitflags 2.13.2, glob 0.3.4, log 0.4.35, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12
 
@@ -1528,7 +1647,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 22
+### 本文 26
 
 対象: block-buffer 0.10.4
 
@@ -1560,7 +1679,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 23
+### 本文 27
 
 対象: block-buffer 0.12.1
 
@@ -1592,7 +1711,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 24
+### 本文 28
 
 対象: brotli 9.1.3
 
@@ -1618,7 +1737,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 25
+### 本文 29
 
 対象: bytes 1.12.2
 
@@ -1650,7 +1769,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 26
+### 本文 30
 
 対象: cfb 0.14.0
 
@@ -1678,7 +1797,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 27
+### 本文 31
 
 対象: cfg-if 1.0.5, socket2 0.6.5
 
@@ -1710,7 +1829,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 28
+### 本文 32
 
 対象: const-oid 0.10.3, cpufeatures 0.3.1
 
@@ -1742,7 +1861,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 29
+### 本文 33
 
 対象: constant_time_eq 0.6.2, dunce 1.0.5
 
@@ -1870,7 +1989,7 @@ express Statement of Purpose.
     this CC0 or use of the Work.
 ````
 
-### 本文 30
+### 本文 34
 
 対象: constant_time_eq 0.6.2
 
@@ -1891,7 +2010,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 31
+### 本文 35
 
 対象: cookie 0.18.3
 
@@ -2100,7 +2219,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 32
+### 本文 36
 
 対象: cookie 0.18.3
 
@@ -2133,7 +2252,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 33
+### 本文 37
 
 対象: cpufeatures 0.2.17
 
@@ -2165,7 +2284,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 34
+### 本文 38
 
 対象: crc32fast 1.5.6, ctor 1.0.14, dpi 0.1.2, hex 0.4.3, json-patch 5.0.0, native-tls 0.2.18, tao 0.38.0
 
@@ -2373,7 +2492,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 35
+### 本文 39
 
 対象: crc32fast 1.5.6
 
@@ -2401,7 +2520,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 36
+### 本文 40
 
 対象: crossbeam-channel 0.5.17, crossbeam-utils 0.8.23
 
@@ -2435,7 +2554,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 37
+### 本文 41
 
 対象: crossbeam-channel 0.5.17
 
@@ -3035,7 +3154,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 38
+### 本文 42
 
 対象: crypto-common 0.1.7
 
@@ -3067,7 +3186,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 39
+### 本文 43
 
 対象: crypto-common 0.2.2
 
@@ -3099,7 +3218,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 40
+### 本文 44
 
 対象: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.41.0
 
@@ -3479,7 +3598,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 ````
 
-### 本文 41
+### 本文 45
 
 対象: darling 0.24.1, darling_core 0.24.1, darling_macro 0.24.1
 
@@ -3507,7 +3626,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 42
+### 本文 46
 
 対象: deranged 0.5.9
 
@@ -3715,7 +3834,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 43
+### 本文 47
 
 対象: deranged 0.5.9
 
@@ -3741,7 +3860,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 44
+### 本文 48
 
 対象: derive_more 2.1.1, derive_more-impl 2.1.1
 
@@ -3769,7 +3888,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 45
+### 本文 49
 
 対象: digest 0.10.7
 
@@ -3801,7 +3920,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 46
+### 本文 50
 
 対象: digest 0.11.3
 
@@ -3834,7 +3953,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 47
+### 本文 51
 
 対象: dirs 7.0.0, dirs-sys 0.5.0
 
@@ -4015,7 +4134,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    of your accepting any such warranty or additional liability.
 ````
 
-### 本文 48
+### 本文 52
 
 対象: dirs 7.0.0, dirs-sys 0.5.0
 
@@ -4041,7 +4160,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 49
+### 本文 53
 
 対象: dom_query 0.30.0
 
@@ -4075,7 +4194,7 @@ derived from the "nipper" project (https://github.com/importcjj/nipper),
 developed by Chen Jiaju, licensed under the MIT License and the Apache License 2.0 (dual licensed).
 ````
 
-### 本文 50
+### 本文 54
 
 対象: dpi 0.1.2
 
@@ -4133,7 +4252,7 @@ have been licensed under extremely permissive terms.
 ------------------------------------------------------------------------------
 ````
 
-### 本文 51
+### 本文 55
 
 対象: equivalent 1.0.3
 
@@ -4165,7 +4284,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 52
+### 本文 56
 
 対象: fdeflate 0.3.7, ident_case 1.0.1
 
@@ -4197,7 +4316,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 53
+### 本文 57
 
 対象: flate2 1.1.11
 
@@ -4229,7 +4348,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 54
+### 本文 58
 
 対象: fnv 1.0.7
 
@@ -4261,7 +4380,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 55
+### 本文 59
 
 対象: foldhash 0.2.0
 
@@ -4287,7 +4406,7 @@ the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ````
 
-### 本文 56
+### 本文 60
 
 対象: form_urlencoded 1.2.3
 
@@ -4319,7 +4438,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 57
+### 本文 61
 
 対象: futures-channel 0.3.34, futures-core 0.3.34, futures-macro 0.3.34, futures-sink 0.3.34, futures-task 0.3.34, futures-util 0.3.34
 
@@ -4528,7 +4647,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 58
+### 本文 62
 
 対象: futures-channel 0.3.34, futures-core 0.3.34, futures-macro 0.3.34, futures-sink 0.3.34, futures-task 0.3.34, futures-util 0.3.34
 
@@ -4561,7 +4680,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 59
+### 本文 63
 
 対象: generic-array 0.14.7
 
@@ -4589,7 +4708,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 60
+### 本文 64
 
 対象: getrandom 0.3.4, getrandom 0.4.3
 
@@ -4797,7 +4916,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 61
+### 本文 65
 
 対象: getrandom 0.3.4
 
@@ -4830,7 +4949,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 62
+### 本文 66
 
 対象: getrandom 0.4.3
 
@@ -4863,7 +4982,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 63
+### 本文 67
 
 対象: hashbrown 0.17.2
 
@@ -4895,7 +5014,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 64
+### 本文 68
 
 対象: heck 0.5.0, unicode-segmentation 1.13.3
 
@@ -4927,7 +5046,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 65
+### 本文 69
 
 対象: hex 0.4.3
 
@@ -4954,7 +5073,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 66
+### 本文 70
 
 対象: html5ever 0.40.1, markup5ever 0.40.0, web_atoms 0.3.0
 
@@ -4986,7 +5105,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 67
+### 本文 71
 
 対象: http 1.5.0
 
@@ -5194,7 +5313,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 68
+### 本文 72
 
 対象: http 1.5.0
 
@@ -5226,7 +5345,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 69
+### 本文 73
 
 対象: http-body 1.1.0, http-body-util 0.1.5
 
@@ -5258,7 +5377,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 70
+### 本文 74
 
 対象: httparse 1.10.1
 
@@ -5284,7 +5403,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 71
+### 本文 75
 
 対象: httpdate 1.0.3
 
@@ -5310,7 +5429,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 72
+### 本文 76
 
 対象: hybrid-array 0.4.15
 
@@ -5342,7 +5461,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 73
+### 本文 77
 
 対象: hyper 1.13.0
 
@@ -5368,7 +5487,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 74
+### 本文 78
 
 対象: hyper-tls 0.6.0
 
@@ -5394,7 +5513,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 75
+### 本文 79
 
 対象: hyper-util 0.1.21
 
@@ -5420,7 +5539,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 76
+### 本文 80
 
 対象: ico 0.6.0
 
@@ -5448,7 +5567,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 77
+### 本文 81
 
 対象: icu_collections 2.4.0, icu_locale_core 2.4.0, icu_normalizer 2.4.0, icu_normalizer_data 2.4.0, icu_properties 2.4.0, icu_properties_data 2.4.0, icu_provider 2.4.0, litemap 0.8.3, potential_utf 0.1.6, tinystr 0.8.5, writeable 0.6.4, yoke 0.8.4, yoke-derive 0.8.4, zerofrom 0.1.8, zerofrom-derive 0.1.8, zerotrie 0.2.5, zerovec 0.11.9, zerovec-derive 0.11.7
 
@@ -5501,7 +5620,7 @@ Portions of ICU4X may have been adapted from ICU4C and/or ICU4J.
 ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation and others.
 ````
 
-### 本文 78
+### 本文 82
 
 対象: idna 1.1.0, percent-encoding 2.3.2, url 2.5.9
 
@@ -5533,7 +5652,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 79
+### 本文 83
 
 対象: idna_adapter 1.2.2
 
@@ -5565,7 +5684,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 80
+### 本文 84
 
 対象: indexmap 2.14.2
 
@@ -5597,7 +5716,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 81
+### 本文 85
 
 対象: infer 0.22.0
 
@@ -5625,7 +5744,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 82
+### 本文 86
 
 対象: ipnet 2.12.3
 
@@ -5833,7 +5952,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 83
+### 本文 87
 
 対象: ipnet 2.12.3
 
@@ -5847,7 +5966,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 84
+### 本文 88
 
 対象: json-patch 5.0.0
 
@@ -5875,7 +5994,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 85
+### 本文 89
 
 対象: jsonptr 0.8.2
 
@@ -6083,7 +6202,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 86
+### 本文 90
 
 対象: jsonptr 0.8.2
 
@@ -6111,7 +6230,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 87
+### 本文 91
 
 対象: keyboard-types 0.8.3
 
@@ -6137,7 +6256,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 88
+### 本文 92
 
 対象: libc 0.2.191
 
@@ -6169,7 +6288,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 89
+### 本文 93
 
 対象: lock_api 0.4.14, parking_lot 0.12.5, parking_lot_core 0.9.12
 
@@ -6201,7 +6320,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 90
+### 本文 94
 
 対象: matchit 0.8.4
 
@@ -6229,7 +6348,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 91
+### 本文 95
 
 対象: matchit 0.8.4
 
@@ -6265,7 +6384,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### 本文 92
+### 本文 96
 
 対象: mime 0.3.18
 
@@ -6291,7 +6410,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 93
+### 本文 97
 
 対象: miniz_oxide 0.8.9, miniz_oxide 0.9.1
 
@@ -6323,7 +6442,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 94
+### 本文 98
 
 対象: miniz_oxide 0.8.9, miniz_oxide 0.9.1
 
@@ -6344,7 +6463,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ````
 
-### 本文 95
+### 本文 99
 
 対象: mio 1.2.5
 
@@ -6370,7 +6489,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 96
+### 本文 100
 
 対象: muda 0.22.0, tray-icon 0.27.0
 
@@ -6398,7 +6517,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 97
+### 本文 101
 
 対象: muda 0.22.0
 
@@ -6424,7 +6543,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/muda.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 98
+### 本文 102
 
 対象: native-tls 0.2.18
 
@@ -6450,7 +6569,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 99
+### 本文 103
 
 対象: new_debug_unreachable 1.0.6
 
@@ -6482,7 +6601,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 100
+### 本文 104
 
 対象: num-conv 0.2.2
 
@@ -6508,7 +6627,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 101
+### 本文 105
 
 対象: open 5.4.5
 
@@ -6540,7 +6659,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 102
+### 本文 106
 
 対象: option-ext 0.2.0
 
@@ -6920,7 +7039,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 ````
 
-### 本文 103
+### 本文 107
 
 対象: phf 0.14.0, phf_generator 0.14.0, phf_macros 0.14.0, phf_shared 0.14.0
 
@@ -6947,7 +7066,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 104
+### 本文 108
 
 対象: plist 1.10.5
 
@@ -6973,7 +7092,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 105
+### 本文 109
 
 対象: png 0.18.1
 
@@ -7005,7 +7124,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 106
+### 本文 110
 
 対象: powerfmt 0.2.1
 
@@ -7213,7 +7332,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 107
+### 本文 111
 
 対象: powerfmt 0.2.1
 
@@ -7239,7 +7358,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 108
+### 本文 112
 
 対象: precomputed-hash 0.1.1
 
@@ -7267,7 +7386,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 109
+### 本文 113
 
 対象: qrcode 0.14.1
 
@@ -7292,7 +7411,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 110
+### 本文 114
 
 対象: quick-xml 0.42.0
 
@@ -7322,7 +7441,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 111
+### 本文 115
 
 対象: raw-window-handle 0.6.2
 
@@ -7350,7 +7469,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 112
+### 本文 116
 
 対象: raw-window-handle 0.6.2
 
@@ -7368,7 +7487,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ````
 
-### 本文 113
+### 本文 117
 
 対象: reqwest 0.13.5
 
@@ -7576,7 +7695,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 114
+### 本文 118
 
 対象: reqwest 0.13.5
 
@@ -7602,7 +7721,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 115
+### 本文 119
 
 対象: rfd 0.17.2
 
@@ -7630,7 +7749,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 116
+### 本文 120
 
 対象: rustls-pki-types 1.15.1
 
@@ -7838,7 +7957,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 117
+### 本文 121
 
 対象: rustls-pki-types 1.15.1
 
@@ -7870,7 +7989,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 118
+### 本文 122
 
 対象: ryu 1.0.23
 
@@ -7900,7 +8019,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 119
+### 本文 123
 
 対象: same-file 1.0.6, winapi-util 0.1.11
 
@@ -7928,7 +8047,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 120
+### 本文 124
 
 対象: schannel 0.1.30
 
@@ -7942,7 +8061,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 121
+### 本文 125
 
 対象: schemars 0.8.22, schemars_derive 0.8.22
 
@@ -7970,7 +8089,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 122
+### 本文 126
 
 対象: scopeguard 1.2.0
 
@@ -8002,7 +8121,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 123
+### 本文 127
 
 対象: serde_spanned 1.1.3, toml 1.2.3+spec-1.1.0, toml_datetime 1.1.3+spec-1.1.0, toml_parser 1.1.7+spec-1.1.0, toml_writer 1.2.0+spec-1.1.0
 
@@ -8210,7 +8329,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 124
+### 本文 128
 
 対象: serde_spanned 1.1.3, toml 1.2.3+spec-1.1.0, toml_datetime 1.1.3+spec-1.1.0, toml_parser 1.1.7+spec-1.1.0, toml_writer 1.2.0+spec-1.1.0
 
@@ -8236,7 +8355,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 125
+### 本文 129
 
 対象: serde_urlencoded 0.7.1
 
@@ -8268,7 +8387,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 126
+### 本文 130
 
 対象: serde_with 3.25.0, serde_with_macros 3.25.0
 
@@ -8300,7 +8419,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 127
+### 本文 131
 
 対象: serialize-to-javascript 0.1.2, serialize-to-javascript-impl 0.1.2
 
@@ -8328,7 +8447,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 128
+### 本文 132
 
 対象: sha2 0.10.9
 
@@ -8362,7 +8481,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 129
+### 本文 133
 
 対象: sha2 0.11.3
 
@@ -8397,7 +8516,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 130
+### 本文 134
 
 対象: simd-adler32 0.3.10
 
@@ -8425,7 +8544,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 131
+### 本文 135
 
 対象: siphasher 1.0.4
 
@@ -8439,7 +8558,7 @@ http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
 option.
 ````
 
-### 本文 132
+### 本文 136
 
 対象: slab 0.4.12
 
@@ -8471,7 +8590,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 133
+### 本文 137
 
 対象: smallvec 1.16.6
 
@@ -8503,7 +8622,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 134
+### 本文 138
 
 対象: softbuffer 0.4.8
 
@@ -8711,7 +8830,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 135
+### 本文 139
 
 対象: softbuffer 0.4.8
 
@@ -8737,7 +8856,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 136
+### 本文 140
 
 対象: stable_deref_trait 1.2.1
 
@@ -8769,7 +8888,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 137
+### 本文 141
 
 対象: string_cache 0.11.0
 
@@ -8801,7 +8920,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 138
+### 本文 142
 
 対象: strsim 0.11.1
 
@@ -8831,7 +8950,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 139
+### 本文 143
 
 対象: synstructure 0.14.0
 
@@ -8845,7 +8964,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 140
+### 本文 144
 
 対象: tao 0.38.0
 
@@ -8870,7 +8989,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tao.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 141
+### 本文 145
 
 対象: tauri 2.13.0, tauri-codegen 2.8.0, tauri-macros 2.8.0, tauri-runtime 2.13.0, tauri-runtime-wry 2.13.0, tauri-utils 2.11.0
 
@@ -8898,7 +9017,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 142
+### 本文 146
 
 対象: tauri-plugin-single-instance 2.5.5
 
@@ -8925,7 +9044,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 143
+### 本文 147
 
 対象: tauri-plugin-single-instance 2.5.5
 
@@ -8953,7 +9072,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 144
+### 本文 148
 
 対象: tendril 0.5.1
 
@@ -8985,7 +9104,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 145
+### 本文 149
 
 対象: time 0.3.55, time-core 0.1.9, time-macros 0.2.32
 
@@ -9011,7 +9130,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 146
+### 本文 150
 
 対象: tokio 1.54.1, tokio-stream 0.1.19, tokio-util 0.7.20
 
@@ -9039,7 +9158,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 147
+### 本文 151
 
 対象: tokio-macros 2.7.2
 
@@ -9068,7 +9187,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 148
+### 本文 152
 
 対象: tokio-native-tls 0.3.1, tracing 0.1.44, tracing-attributes 0.1.31, tracing-core 0.1.36
 
@@ -9100,7 +9219,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 149
+### 本文 153
 
 対象: tower 0.5.3, tower-layer 0.3.3, tower-service 0.3.3
 
@@ -9132,7 +9251,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 150
+### 本文 154
 
 対象: tower-http 0.6.11
 
@@ -9164,7 +9283,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 151
+### 本文 155
 
 対象: tray-icon 0.27.0
 
@@ -9190,7 +9309,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tray-icon.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 152
+### 本文 156
 
 対象: try-lock 0.2.5
 
@@ -9217,7 +9336,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 153
+### 本文 157
 
 対象: typenum 1.20.1
 
@@ -9225,7 +9344,7 @@ THE SOFTWARE.
 MIT OR Apache-2.0
 ````
 
-### 本文 154
+### 本文 158
 
 対象: typenum 1.20.1
 
@@ -9433,7 +9552,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### 本文 155
+### 本文 159
 
 対象: typenum 1.20.1
 
@@ -9461,7 +9580,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 156
+### 本文 160
 
 対象: unicode-ident 1.0.27
 
@@ -9507,7 +9626,7 @@ dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 ````
 
-### 本文 157
+### 本文 161
 
 対象: urlpattern 0.6.0
 
@@ -9535,7 +9654,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 158
+### 本文 162
 
 対象: utf_types 1.0.0, utf8_iter 1.1.0
 
@@ -9567,7 +9686,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 159
+### 本文 163
 
 対象: uuid 1.29.3
 
@@ -9600,7 +9719,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 160
+### 本文 164
 
 対象: want 0.3.2
 
@@ -9626,7 +9745,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### 本文 161
+### 本文 165
 
 対象: web-time 1.1.0
 
@@ -9834,7 +9953,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 162
+### 本文 166
 
 対象: web-time 1.1.0
 
@@ -9862,7 +9981,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 163
+### 本文 167
 
 対象: webview2-com 0.39.1
 
@@ -9878,7 +9997,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 164
+### 本文 168
 
 対象: webview2-com-macros 0.8.1
 
@@ -9894,7 +10013,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 165
+### 本文 169
 
 対象: webview2-com-sys 0.39.1
 
@@ -9910,7 +10029,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 166
+### 本文 170
 
 対象: window-vibrancy 0.8.1
 
@@ -9938,7 +10057,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 167
+### 本文 171
 
 対象: window-vibrancy 0.8.1
 
@@ -9964,7 +10083,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/window-vibrancy.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 168
+### 本文 172
 
 対象: windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.2.1, windows-numerics 0.3.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
 
@@ -10172,7 +10291,7 @@ Apache License
    limitations under the License.
 ````
 
-### 本文 169
+### 本文 173
 
 対象: windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.2.1, windows-numerics 0.3.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
 
@@ -10200,7 +10319,7 @@ MIT License
     SOFTWARE
 ````
 
-### 本文 170
+### 本文 174
 
 対象: wry 0.58.2
 
@@ -10228,7 +10347,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 171
+### 本文 175
 
 対象: wry 0.58.2
 
@@ -10255,7 +10374,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/wry.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-### 本文 172
+### 本文 176
 
 対象: zeroize 1.9.2
 
@@ -10287,7 +10406,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 173
+### 本文 177
 
 対象: zeroize_derive 1.5.0
 
@@ -10319,7 +10438,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### 本文 174
+### 本文 178
 
 対象: zip 9.9.0
 
@@ -10347,7 +10466,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### 本文 175
+### 本文 179
 
 対象: zlib-rs 0.6.9
 
